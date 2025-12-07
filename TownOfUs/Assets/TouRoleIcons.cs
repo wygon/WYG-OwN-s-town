@@ -177,6 +177,9 @@ public static class TouRoleIcons
     public static LoadableAsset<Sprite> Morphling { get; } =
         new LoadableBundleAsset<Sprite>("Morphling", TouAssets.MainBundle);
 
+    public static LoadableAsset<Sprite> Noclip { get; } =
+        new LoadableBundleAsset<Sprite>("Morphling", TouAssets.MainBundle);
+
     public static LoadableAsset<Sprite> Swooper { get; } =
         new LoadableBundleAsset<Sprite>("Swooper", TouAssets.MainBundle);
 

@@ -92,6 +92,8 @@ public enum AbilityType
     // MorphlingSample,
     MorphlingMorph,
     MorphlingUnmorph,
+    NoclipNoclip,
+    NoclipUnNoclip,
     SwooperSwoop,
     SwooperUnswoop,
     TraitorChangeRole,

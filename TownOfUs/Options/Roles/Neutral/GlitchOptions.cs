@@ -1,32 +1,32 @@
-﻿using MiraAPI.GameOptions;
-using MiraAPI.GameOptions.Attributes;
-using MiraAPI.Utilities;
-using TownOfUs.Roles.Neutral;
+﻿//using MiraAPI.GameOptions;
+//using MiraAPI.GameOptions.Attributes;
+//using MiraAPI.Utilities;
+//using TownOfUs.Roles.Neutral;
 
-namespace TownOfUs.Options.Roles.Neutral;
+//namespace TownOfUs.Options.Roles.Neutral;
 
-public sealed class GlitchOptions : AbstractOptionGroup<GlitchRole>
-{
-    public override string GroupName => TouLocale.Get("TouRoleGlitch", "Glitch");
+//public sealed class IcenbergOptions : AbstractOptionGroup<IcenbergRole>
+//{
+//    public override string GroupName => TouLocale.Get("TouRoleIcenberg", "Icenberg");
 
-    [ModdedNumberOption("TouOptionGlitchKillCooldown", 10f, 60f, 2.5f, MiraNumberSuffixes.Seconds)]
-    public float KillCooldown { get; set; } = 25f;
+//    [ModdedNumberOption("TouOptionIcenbergKillCooldown", 10f, 60f, 2.5f, MiraNumberSuffixes.Seconds)]
+//    public float KillCooldown { get; set; } = 25f;
 
-    [ModdedNumberOption("TouOptionGlitchMimicCooldown", 10f, 60f, 2.5f, MiraNumberSuffixes.Seconds)]
-    public float MimicCooldown { get; set; } = 25f;
+//    [ModdedNumberOption("TouOptionIcenbergFreezeCooldown", 10f, 60f, 2.5f, MiraNumberSuffixes.Seconds)]
+//    public float FreezeCooldown { get; set; } = 25f;
 
-    [ModdedNumberOption("TouOptionGlitchMimicDuration", 5f, 15f, 2.5f, MiraNumberSuffixes.Seconds)]
-    public float MimicDuration { get; set; } = 10f;
+//    [ModdedNumberOption("TouOptionIcenbergFreezeDuration", 5f, 15f, 2.5f, MiraNumberSuffixes.Seconds)]
+//    public float FreezeDuration { get; set; } = 10f;
 
-    [ModdedToggleOption("TouOptionGlitchMoveInMimicMenu")]
-    public bool MoveWithMenu { get; set; } = true;
+//    //[ModdedToggleOption("TouOptionIcenbergMoveInMimicMenu")]
+//    //public bool MoveWithMenu { get; set; } = true;
 
-    [ModdedNumberOption("TouOptionGlitchHackCooldown", 10f, 60f, 2.5f, MiraNumberSuffixes.Seconds)]
-    public float HackCooldown { get; set; } = 25f;
+//    //[ModdedNumberOption("TouOptionIcenbergBlizzardCooldown", 10f, 60f, 2.5f, MiraNumberSuffixes.Seconds)]
+//    //public float BlizzardCooldown { get; set; } = 25f;
 
-    [ModdedNumberOption("TouOptionGlitchHackDuration", 5f, 15f, 2.5f, MiraNumberSuffixes.Seconds)]
-    public float HackDuration { get; set; } = 10f;
+//    [ModdedNumberOption("TouOptionIcenbergBlizzardDuration", 5f, 15f, 2.5f, MiraNumberSuffixes.Seconds)]
+//    public float BlizzardDuration { get; set; } = 10f;
 
-    [ModdedToggleOption("TouOptionGlitchCan Vent")]
-    public bool CanVent { get; set; } = true;
-}
+//    [ModdedToggleOption("TouOptionIcenbergCan Vent")]
+//    public bool CanVent { get; set; } = true;
+//}

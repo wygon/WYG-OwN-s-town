@@ -53,6 +53,8 @@ public static class TouImpAssets
 
     public static LoadableAsset<Sprite> DetonatingSprite { get; } =
         new LoadableBundleAsset<Sprite>("DetonatingButton", TouAssets.MainBundle);
+    public static LoadableAsset<Sprite> NoclipSprite { get; } =
+        new LoadableBundleAsset<Sprite>("PlantButton", TouAssets.MainBundle);
 
     public static LoadableAsset<Sprite> PlantSprite { get; } =
         new LoadableBundleAsset<Sprite>("PlantButton", TouAssets.MainBundle);
@@ -86,4 +88,5 @@ public static class TouImpAssets
 
     public static LoadableAsset<Sprite> MinerRoleBanner { get; } =
         new LoadableBundleAsset<Sprite>("MinerBanner", TouAssets.MainBundle);
+  
 }

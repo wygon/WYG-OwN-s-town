@@ -58,6 +58,7 @@ public sealed class SwoopModifier : ConcealedModifier, IVisualAppearance
         if (Player.AmOwner)
         {
             TouAudio.PlaySound(TouAudio.SwooperActivateSound);
+            UnityEngine.Debug.Log($"[SWOOPER] SWOOP deactivated for player: {Player.name}");
         }
 
         Player.RawSetAppearance(this);

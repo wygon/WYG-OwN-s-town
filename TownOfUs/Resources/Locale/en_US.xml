@@ -1211,7 +1211,13 @@
   <string name="TouOptionSwooperSwoopUsesPerRound">Swoop Uses Per Round</string>
   <string name="TouOptionSwooperSwoopCooldown">Swoop Cooldown</string>
   <string name="TouOptionSwooperSwoopDuration">Swoop Duration</string>
-  <string name="TouOptionSwooperCanVent">Swooper Can Vent</string>
+  <string name="TouOptionSwooperCanVent">Swooper Can Vent</string>	
+  <!--Noclip-->
+	<string name="TouRoleNoclip">Noclip</string>
+	<string name="TouRoleNoclipIntroBlurb">Walk Through Walls and Kill Your Enemies</string>
+	<!-- TODO SW -->
+	<string name="TouRoleNoclipTabDescription">Walk Noclip is able to walk trought walls</string>
+	<string name="TouRoleNoclipWikiDescription">Noclip is able to walk trought walls</string>
   <!-- Traitor Wiki / Abilities -->
   <string name="TouRoleTraitor">Traitor</string>
   <string name="TouRoleTraitorIntroBlurb">Betray The Crewmates!</string>
